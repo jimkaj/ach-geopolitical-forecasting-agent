@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261122_130020",
-  "last_update": "2026-11-22T13:00:20.896952",
+  "matrix_version": "20261205_225106",
+  "last_update": "2026-12-05T22:53:58.337141",
   "hypothesis_names": {
     "h1": "United Arab Emirates supports the United States",
     "h2": "United Arab Emirates maintains a neutral stance with the United States",
@@ -563,6 +563,58 @@
         "h1": "+",
         "h2": "N/A",
         "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+      "title": "Eisenkot appears to reject Netanyahu\u2019s push for unity government deal",
+      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+      "source": "The Guardian",
+      "published_date": "2026-11-29T14:58:55+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/01/quebec-lawmakers-to-forgo-oath-of-allegiance-to-king-charles",
+      "title": "Quebec lawmakers to forgo oath of allegiance to King Charles",
+      "url": "https://www.theguardian.com/world/2026/dec/01/quebec-lawmakers-to-forgo-oath-of-allegiance-to-king-charles",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T12:00:53+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/canada-human-rights-museum-palestine",
+      "title": "Head of Canada\u2019s human rights museum resigns over Palestine exhibit controversy",
+      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T20:07:38+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "title": "Voters prepare to drop their marbles in \u2018uniquely Gambian\u2019 electoral process",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T05:00:42+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
       },
       "confidence": 1.0
     }

@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261122_130011",
-  "last_update": "2026-11-22T13:00:11.726717",
+  "matrix_version": "20261205_223753",
+  "last_update": "2026-12-05T22:42:36.328547",
   "hypothesis_names": {
     "h1": "Iran supports the United States",
     "h2": "Iran maintains a neutral stance with the United States",
@@ -2626,6 +2626,97 @@
       "url": "https://www.theguardian.com/world/2026/nov/18/pete-hegseth-venezuela-nicolas-maduro-military",
       "source": "The Guardian",
       "published_date": "2026-11-18T20:24:19+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+      "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T19:30:34+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "title": "Rightwing figures hail Spain election as Le Pen celebrates \u2018patriotic wave\u2019 sweeping Europe",
+      "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "source": "The Guardian",
+      "published_date": "2026-11-30T03:17:40+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+      "title": "Iran\u2019s leaders vow to break US naval blockade as government braces for protests",
+      "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+      "source": "The Guardian",
+      "published_date": "2026-12-02T16:12:06+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+      "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower",
+      "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T04:22:31+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
+      "title": "Christine Lagarde set to be named as chair of Davos organiser WEF",
+      "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T11:01:57+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+      "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+      "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T12:40:28+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
+      "title": "India\u2019s lower house passes divisive bill to increase number of MPs and redraw political map",
+      "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T13:26:17+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

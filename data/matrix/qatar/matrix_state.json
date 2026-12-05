@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261122_130014",
-  "last_update": "2026-11-22T13:00:14.541562",
+  "matrix_version": "20261205_224720",
+  "last_update": "2026-12-05T22:50:58.424243",
   "hypothesis_names": {
     "h1": "Qatar supports the United States",
     "h2": "Qatar maintains a neutral stance with the United States",
@@ -767,6 +767,71 @@
       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
       "source": "The Guardian",
       "published_date": "2026-11-20T08:19:28+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/football-star-letter-brazilian-president-russian-prison-leticia-villar",
+      "title": "\u2018Here I work like a slave\u2019: football star\u2019s letter to Brazilian president from Russian penal colony",
+      "url": "https://www.theguardian.com/world/2026/dec/03/football-star-letter-brazilian-president-russian-prison-leticia-villar",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T06:00:44+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/thursday-briefing-labour-promised-to-fix-britains-housing-crisis-hows-that-going",
+      "title": "Thursday briefing: Labour promised to fix Britain\u2019s housing crisis. How\u2019s that going?",
+      "url": "https://www.theguardian.com/world/2026/dec/03/thursday-briefing-labour-promised-to-fix-britains-housing-crisis-hows-that-going",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T06:43:08+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/04/ukraine-war-briefing-uk-and-france-ridicule-russias-transcript-of-alleged-call-labelling-it-fake",
+      "title": "Ukraine war briefing: UK and France ridicule Russia\u2019s transcript of alleged call, labelling it fake",
+      "url": "https://www.theguardian.com/world/2026/dec/04/ukraine-war-briefing-uk-and-france-ridicule-russias-transcript-of-alleged-call-labelling-it-fake",
+      "source": "The Guardian",
+      "published_date": "2026-12-04T01:05:22+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "title": "Canadian pilot angers Cuba by dropping \u2018freedom\u2019 leaflets over Havana",
+      "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "source": "The Guardian",
+      "published_date": "2026-12-05T06:33:58+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/02/russia-estonia-nato-war-simulation",
+      "title": "Russia would gain foothold in Estonia in military attack, war simulation finds",
+      "url": "https://www.theguardian.com/world/2026/dec/02/russia-estonia-nato-war-simulation",
+      "source": "The Guardian",
+      "published_date": "2026-12-02T13:56:04+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

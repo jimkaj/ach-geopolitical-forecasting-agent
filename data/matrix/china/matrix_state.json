@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261122_130009",
-  "last_update": "2026-11-22T13:00:09.175755",
+  "matrix_version": "20261205_221750",
+  "last_update": "2026-12-05T22:37:52.811068",
   "hypothesis_names": {
     "h1": "China supports the United States",
     "h2": "China maintains a neutral stance with the United States",
@@ -6179,6 +6179,331 @@
         "h1": "-",
         "h2": "+",
         "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "source": "The Guardian",
+      "published_date": "2026-11-30T15:10:33+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 0.6666666666666666
+    },
+    {
+      "article_id": "world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+      "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T14:50:35+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "+",
+        "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "title": "China clamps down on flood of \u2018vulgar\u2019 and \u2018homogeneous\u2019 AI microdramas",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T03:00:38+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "source": "The Guardian",
+      "published_date": "2026-12-05T13:01:34+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/30/united-nations-at-stalemate-in-vote-to-elect-new-secretary-general",
+      "title": "United Nations at stalemate in vote to elect new secretary general",
+      "url": "https://www.theguardian.com/world/2026/nov/30/united-nations-at-stalemate-in-vote-to-elect-new-secretary-general",
+      "source": "The Guardian",
+      "published_date": "2026-11-30T23:13:33+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "N/A",
+        "h3": "-"
+      },
+      "confidence": 0.9
+    },
+    {
+      "article_id": "world/2026/dec/03/lana-nusseibeh-is-not-the-right-person-to-lead-the-united-nations",
+      "title": "Lana Nusseibeh is not the right person to lead the United Nations",
+      "url": "https://www.theguardian.com/world/2026/dec/03/lana-nusseibeh-is-not-the-right-person-to-lead-the-united-nations",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T17:31:17+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+      "title": "By rolling out red carpet for Kim, China is positioning itself as world\u2019s mediator",
+      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+      "source": "The Guardian",
+      "published_date": "2026-12-02T06:28:52+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "+",
+        "h3": "++"
+      },
+      "confidence": 0.9666666666666667
+    },
+    {
+      "article_id": "world/2026/nov/30/sanchez-defeat-latest-stage-of-centre-left-vertiginous-fall-across-eu",
+      "title": "EU\u2019s centre left was once mighty; now it\u2019s out of power almost everywhere. What went wrong?",
+      "url": "https://www.theguardian.com/world/2026/nov/30/sanchez-defeat-latest-stage-of-centre-left-vertiginous-fall-across-eu",
+      "source": "The Guardian",
+      "published_date": "2026-11-30T13:53:03+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips \u2013 and why it still needs them",
+      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "source": "The Guardian",
+      "published_date": "2026-12-02T00:50:46+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "title": "\u2018Victory for democracy\u2019: Taiwan\u2019s ruling party secures best result in a decade",
+      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "source": "The Guardian",
+      "published_date": "2026-11-29T01:41:18+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+      "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+      "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T19:22:03+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+      "source": "The Guardian",
+      "published_date": "2026-12-02T16:56:00+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+      "title": "Triumph of the right in Spain will send shockwaves across Europe",
+      "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+      "source": "The Guardian",
+      "published_date": "2026-11-30T00:00:22+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/02/maastricht-deal-two-speed-europe-british-optout-1991",
+      "title": "Maastricht deal signals two-speed Europe \u2013 archive, 1991",
+      "url": "https://www.theguardian.com/world/2026/dec/02/maastricht-deal-two-speed-europe-british-optout-1991",
+      "source": "The Guardian",
+      "published_date": "2026-12-02T09:24:58+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+      "title": "Israel\u2019s Eisenkot races to form government before Sunday deadline",
+      "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+      "source": "The Guardian",
+      "published_date": "2026-12-04T15:04:53+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/05/hiroshima-atomic-bomb-survivor-setsuko-thurlow-still-dreams-of-a-nuclear-free-world",
+      "title": "Eighty-one years since she was pulled from the rubble of Hiroshima, one woman still fights for her dream of a nuclear-free world",
+      "url": "https://www.theguardian.com/world/2026/dec/05/hiroshima-atomic-bomb-survivor-setsuko-thurlow-still-dreams-of-a-nuclear-free-world",
+      "source": "The Guardian",
+      "published_date": "2026-12-05T10:00:22+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "title": "Pedro S\u00e1nchez resigns as leader of Spain\u2019s Socialist party after election defeat \u2013 as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "source": "The Guardian",
+      "published_date": "2026-11-30T15:19:59+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "source": "The Guardian",
+      "published_date": "2026-12-05T16:23:16+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+      "source": "The Guardian",
+      "published_date": "2026-11-28T16:00:44+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/29/the-shenzhen-summit-and-the-sudetenland",
+      "title": "The Shenzhen summit and the Sudetenland",
+      "url": "https://www.theguardian.com/world/2026/nov/29/the-shenzhen-summit-and-the-sudetenland",
+      "source": "The Guardian",
+      "published_date": "2026-11-29T17:59:06+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+      "title": "Thousands missing since Nepal flood disaster declared dead",
+      "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T10:29:57+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
+      "title": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his \u2018friend\u2019; Kyiv deploys new laser weapon",
+      "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
+      "source": "The Guardian",
+      "published_date": "2026-11-28T03:19:04+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
+      "title": "Spain\u2019s bellwether election will have big repercussions \u2013 for Europe and the world",
+      "url": "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
+      "source": "The Guardian",
+      "published_date": "2026-11-29T05:00:06+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+      "title": "\u2018At least give us some evidence\u2019: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+      "source": "The Guardian",
+      "published_date": "2026-11-30T01:47:56+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 0.8666666666666667
+    },
+    {
+      "article_id": "world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+      "title": "Switzerland votes to ease strict restrictions on arms exports",
+      "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+      "source": "The Guardian",
+      "published_date": "2026-11-29T18:02:14+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
       },
       "confidence": 1.0
     }

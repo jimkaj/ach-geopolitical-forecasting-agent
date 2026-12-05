@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261122_130013",
-  "last_update": "2026-11-22T13:00:13.354412",
+  "matrix_version": "20261205_224236",
+  "last_update": "2026-12-05T22:47:20.659243",
   "hypothesis_names": {
     "h1": "Israel supports the United States",
     "h2": "Israel maintains a neutral stance with the United States",
@@ -1904,6 +1904,97 @@
         "h3": "-"
       },
       "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+      "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+      "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T11:33:37+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+      "title": "Two M\u00e9decins Sans Fronti\u00e8res staff killed by Israeli strike in Gaza, charity says",
+      "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+      "source": "The Guardian",
+      "published_date": "2026-11-28T12:14:49+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "source": "The Guardian",
+      "published_date": "2026-11-28T18:44:41+00:00",
+      "marks": {
+        "h1": "++",
+        "h2": "-",
+        "h3": "--"
+      },
+      "confidence": 0.9333333333333332
+    },
+    {
+      "article_id": "world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+      "title": "Israeli militants burn nativity scene in \u2018acts of terrorism\u2019 at West Bank churches",
+      "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T14:14:49+00:00",
+      "marks": {
+        "h1": "+",
+        "h2": "N/A",
+        "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+      "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+      "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T08:59:58+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/01/uk-charity-shuts-friends-of-yeshivat-shavei-hevron-illegal-israeli-settlement-school",
+      "title": "UK charity that donated to illegal Israeli settlement shuts after Guardian report",
+      "url": "https://www.theguardian.com/world/2026/dec/01/uk-charity-shuts-friends-of-yeshivat-shavei-hevron-illegal-israeli-settlement-school",
+      "source": "The Guardian",
+      "published_date": "2026-12-01T12:07:01+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+      "title": "US plans to send 500 international troops to Gaza \u2013 with no winter relief for Palestinians",
+      "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+      "source": "The Guardian",
+      "published_date": "2026-12-03T20:06:58+00:00",
+      "marks": {
+        "h1": "+",
+        "h2": "-",
+        "h3": "-"
+      },
+      "confidence": 0.9
     }
   ]
 }
