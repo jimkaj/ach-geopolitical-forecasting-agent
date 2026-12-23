@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261205_224236",
-  "last_update": "2026-12-05T22:47:20.659243",
+  "matrix_version": "20261223_154709",
+  "last_update": "2026-12-23T15:54:06.861083",
   "hypothesis_names": {
     "h1": "Israel supports the United States",
     "h2": "Israel maintains a neutral stance with the United States",
@@ -1995,6 +1995,136 @@
         "h3": "-"
       },
       "confidence": 0.9
+    },
+    {
+      "article_id": "world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "title": "Israel approves new settlement expansion in occupied West Bank",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T19:45:50+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+      "title": "Israel tightens minister\u2019s protection as he warns of \u2018Netanyahu\u2019s intifada\u2019",
+      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+      "source": "The Guardian",
+      "published_date": "2026-12-21T16:50:44+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "title": "Israel \u2018inadvertently\u2019 kills four UN peacekeepers in strike in southern Syria",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T20:19:39+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T17:51:44+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "title": "Israel security minister accuses Netanyahu of \u2018inciting hatred\u2019 against police amid anti-government protests \u2013 as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "source": "The Guardian",
+      "published_date": "2026-12-20T15:52:00+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+      "source": "The Guardian",
+      "published_date": "2026-12-21T14:31:15+00:00",
+      "marks": {
+        "h1": "+",
+        "h2": "N/A",
+        "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
+      "title": "Israel\u2019s new security minister vows prison reforms amid scabies outbreak",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T07:00:32+00:00",
+      "marks": {
+        "h1": "+",
+        "h2": "N/A",
+        "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T17:00:44+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "source": "The Guardian",
+      "published_date": "2026-12-20T14:31:02+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "source": "The Guardian",
+      "published_date": "2026-12-22T18:01:51+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
     }
   ]
 }

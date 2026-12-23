@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261205_225058",
-  "last_update": "2026-12-05T22:50:58.435553",
+  "matrix_version": "20261223_155741",
+  "last_update": "2026-12-23T15:59:06.596362",
   "hypothesis_names": {
     "h1": "Saudi Arabia supports the United States",
     "h2": "Saudi Arabia maintains a neutral stance with the United States",
@@ -474,6 +474,32 @@
         "h3": "+"
       },
       "confidence": 0.9333333333333332
+    },
+    {
+      "article_id": "world/2026/dec/21/saudi-diplomats-uk-rape-allegations",
+      "title": "Two Saudi diplomats accused of rape reportedly flee UK",
+      "url": "https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations",
+      "source": "The Guardian",
+      "published_date": "2026-12-21T08:07:42+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
+      "title": "Human rights experts urge Oman to call off deportation of Guant\u00e1namo Yemenis",
+      "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
+      "source": "The Guardian",
+      "published_date": "2026-12-22T06:00:55+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
     }
   ]
 }

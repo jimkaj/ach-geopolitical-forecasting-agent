@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261205_225106",
-  "last_update": "2026-12-05T22:53:58.337141",
+  "matrix_version": "20261223_155909",
+  "last_update": "2026-12-23T15:59:53.055877",
   "hypothesis_names": {
     "h1": "United Arab Emirates supports the United States",
     "h2": "United Arab Emirates maintains a neutral stance with the United States",
@@ -611,6 +611,19 @@
       "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
       "source": "The Guardian",
       "published_date": "2026-12-03T05:00:42+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+      "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
+      "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+      "source": "The Guardian",
+      "published_date": "2026-12-22T08:00:03+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

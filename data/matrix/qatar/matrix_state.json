@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261205_224720",
-  "last_update": "2026-12-05T22:50:58.424243",
+  "matrix_version": "20261223_155406",
+  "last_update": "2026-12-23T15:57:41.497069",
   "hypothesis_names": {
     "h1": "Qatar supports the United States",
     "h2": "Qatar maintains a neutral stance with the United States",
@@ -832,6 +832,71 @@
       "url": "https://www.theguardian.com/world/2026/dec/02/russia-estonia-nato-war-simulation",
       "source": "The Guardian",
       "published_date": "2026-12-02T13:56:04+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+      "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+      "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+      "source": "The Guardian",
+      "published_date": "2026-12-22T07:00:56+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+      "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+      "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+      "source": "The Guardian",
+      "published_date": "2026-12-17T00:01:58+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/23/wednesday-briefing-a-torrid-12-months-made-bearable-by-the-best-cartoons-of-2026",
+      "title": "Wednesday briefing: A torrid 12 months made bearable by the best cartoons of 2026",
+      "url": "https://www.theguardian.com/world/2026/dec/23/wednesday-briefing-a-torrid-12-months-made-bearable-by-the-best-cartoons-of-2026",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T06:45:25+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/17/icc-warrants-venezuela",
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "source": "The Guardian",
+      "published_date": "2026-12-17T19:21:42+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "title": "\u2018Demonic activity is alive and well\u2019: the exorcists of the Caribbean",
+      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "source": "The Guardian",
+      "published_date": "2026-12-17T11:00:40+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

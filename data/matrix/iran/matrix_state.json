@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261205_223753",
-  "last_update": "2026-12-05T22:42:36.328547",
+  "matrix_version": "20261223_154223",
+  "last_update": "2026-12-23T15:47:09.763488",
   "hypothesis_names": {
     "h1": "Iran supports the United States",
     "h2": "Iran maintains a neutral stance with the United States",
@@ -2717,6 +2717,97 @@
       "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
       "source": "The Guardian",
       "published_date": "2026-12-01T13:26:17+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T01:34:24+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
+      "title": "Yemen\u2019s Houthis say Saudi strike kills at least 19 at civilian camp",
+      "url": "https://www.theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T03:05:23+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/21/us-cuba-threats-attack-trump",
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "source": "The Guardian",
+      "published_date": "2026-12-21T10:00:31+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+      "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+      "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+      "source": "The Guardian",
+      "published_date": "2026-12-22T09:00:01+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "title": "Tehran vows \u2018painful revenge\u2019 after US strike kills three Iranians inside Iraq",
+      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "source": "The Guardian",
+      "published_date": "2026-12-22T13:27:25+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
+      "title": "Power cuts and rocketing prices: Iranians reel from energy and inflation crises",
+      "url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
+      "source": "The Guardian",
+      "published_date": "2026-12-21T10:32:31+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+      "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+      "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T11:00:37+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

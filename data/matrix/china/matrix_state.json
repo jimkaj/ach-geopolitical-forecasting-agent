@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261205_221750",
-  "last_update": "2026-12-05T22:37:52.811068",
+  "matrix_version": "20261223_152314",
+  "last_update": "2026-12-23T15:42:23.370206",
   "hypothesis_names": {
     "h1": "China supports the United States",
     "h2": "China maintains a neutral stance with the United States",
@@ -6500,6 +6500,331 @@
       "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
       "source": "The Guardian",
       "published_date": "2026-11-29T18:02:14+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/german-states-working-group-ban-the-afd",
+      "title": "German states appoint working group to examine possible AfD ban",
+      "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T14:39:08+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+      "title": "Beijing \u2018distorting\u2019 US position on Taiwan after Trump-Xi meeting, Taipei claims",
+      "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+      "source": "The Guardian",
+      "published_date": "2026-12-17T04:40:14+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T03:33:59+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T11:17:06+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T19:13:43+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T05:06:20+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "+",
+        "h3": "++"
+      },
+      "confidence": 0.7999999999999999
+    },
+    {
+      "article_id": "world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+      "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+      "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T10:14:12+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T20:48:09+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+      "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
+      "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T12:57:51+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "title": "Trump says \u2018no immediate plan\u2019 for Iran action after first meeting with Eisenkot",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T00:57:38+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails \u2013 as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T02:59:30+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+      "title": "Women\u2019s shelters in AfD-run German state fear for future despite funding U-turn",
+      "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T05:00:03+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "source": "The Guardian",
+      "published_date": "2026-12-21T21:56:46+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "+",
+        "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "The Guardian",
+      "published_date": "2026-12-19T01:17:07+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels \u2013 as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "source": "The Guardian",
+      "published_date": "2026-12-17T14:54:44+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "title": "UK diplomats call for release of UN report on UAE\u2019s role in Sudan civil war",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T16:31:39+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+      "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+      "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T00:44:03+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
+      "title": "UN likely to appoint first caretaker secretary general in 65 years as security council remains deadlocked",
+      "url": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T21:41:46+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "title": "\u2018If any country wants peace, it is Ukraine,\u2019 says Macron in rebuke to Trump \u2013 as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T15:43:40+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
+      "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
+      "url": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T00:45:11+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "source": "The Guardian",
+      "published_date": "2026-12-20T15:28:15+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+      "title": "\u200bThe environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+      "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+      "source": "The Guardian",
+      "published_date": "2026-12-16T15:25:41+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "source": "The Guardian",
+      "published_date": "2026-12-18T17:17:44+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "title": "Serbia\u2019s student movement picks new PM in aftermath of deadly factory blast",
+      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T13:32:58+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
+      "title": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
+      "url": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
+      "source": "The Guardian",
+      "published_date": "2026-12-17T06:42:20+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",
