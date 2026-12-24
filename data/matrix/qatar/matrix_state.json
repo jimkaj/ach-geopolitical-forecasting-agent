@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261223_155406",
-  "last_update": "2026-12-23T15:57:41.497069",
+  "matrix_version": "20261224_200701",
+  "last_update": "2026-12-24T20:08:31.133815",
   "hypothesis_names": {
     "h1": "Qatar supports the United States",
     "h2": "Qatar maintains a neutral stance with the United States",
@@ -897,6 +897,32 @@
       "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
       "source": "The Guardian",
       "published_date": "2026-12-17T11:00:40+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "title": "Ukraine war briefing: Romania has \u2018no doubt\u2019 Russia is responsible for drone attacks in Black Sea",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "source": "The Guardian",
+      "published_date": "2026-12-20T02:20:41+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "title": "Russia has violated Christmas ceasefire but most parts are \u2018calm\u2019, says Zelenskyy \u2013 as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "source": "The Guardian",
+      "published_date": "2026-12-24T14:06:53+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

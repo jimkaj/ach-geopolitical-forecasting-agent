@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261223_154709",
-  "last_update": "2026-12-23T15:54:06.861083",
+  "matrix_version": "20261224_200457",
+  "last_update": "2026-12-24T20:07:01.572681",
   "hypothesis_names": {
     "h1": "Israel supports the United States",
     "h2": "Israel maintains a neutral stance with the United States",
@@ -2119,6 +2119,45 @@
       "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
       "source": "The Guardian",
       "published_date": "2026-12-22T18:01:51+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/23/jose-andres-israel-gaza",
+      "title": "World Central Kitchen chef Jos\u00e9 Andr\u00e9s presses Israel to ease import restrictions in Gaza",
+      "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T16:12:28+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+      "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+      "source": "The Guardian",
+      "published_date": "2026-12-24T10:28:57+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 0.9333333333333332
+    },
+    {
+      "article_id": "world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+      "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+      "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T16:23:09+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

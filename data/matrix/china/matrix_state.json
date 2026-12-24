@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261223_152314",
-  "last_update": "2026-12-23T15:42:23.370206",
+  "matrix_version": "20261224_195857",
+  "last_update": "2026-12-24T20:04:13.789338",
   "hypothesis_names": {
     "h1": "China supports the United States",
     "h2": "China maintains a neutral stance with the United States",
@@ -6825,6 +6825,58 @@
       "url": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
       "source": "The Guardian",
       "published_date": "2026-12-17T06:42:20+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T17:14:53+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+      "title": "Top UAE official offloads 49% stake in Trump family\u2019s World Liberty Financial",
+      "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T20:11:59+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
+      "title": "If the Commonwealth must change to survive, what could it become?",
+      "url": "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
+      "source": "The Guardian",
+      "published_date": "2026-12-24T15:00:27+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "source": "The Guardian",
+      "published_date": "2026-12-24T13:52:43+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261223_154223",
-  "last_update": "2026-12-23T15:47:09.763488",
+  "matrix_version": "20261224_200413",
+  "last_update": "2026-12-24T20:04:57.348444",
   "hypothesis_names": {
     "h1": "Iran supports the United States",
     "h2": "Iran maintains a neutral stance with the United States",
@@ -2808,6 +2808,19 @@
       "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
       "source": "The Guardian",
       "published_date": "2026-12-16T11:00:37+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "title": "Denmark\u2019s \u2018aggressive\u2019 green targets not holding back economy, says minister",
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "source": "The Guardian",
+      "published_date": "2026-12-24T06:00:54+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",
