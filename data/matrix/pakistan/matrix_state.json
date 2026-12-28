@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261224_200831",
-  "last_update": "2026-12-24T20:08:31.378750",
+  "matrix_version": "20261228_173428",
+  "last_update": "2026-12-28T17:35:08.991177",
   "hypothesis_names": {
     "h1": "Pakistan supports the United States",
     "h2": "Pakistan maintains a neutral stance with the United States",
@@ -407,6 +407,19 @@
         "h1": "+",
         "h2": "N/A",
         "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "title": "Pakistan bans Al Jazeera from operating in country in move that \u2018undermines press freedom\u2019",
+      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "source": "The Guardian",
+      "published_date": "2026-12-26T13:45:26+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "N/A",
+        "h3": "+"
       },
       "confidence": 1.0
     }

@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261224_200701",
-  "last_update": "2026-12-24T20:08:31.133815",
+  "matrix_version": "20261228_173220",
+  "last_update": "2026-12-28T17:34:27.736920",
   "hypothesis_names": {
     "h1": "Qatar supports the United States",
     "h2": "Qatar maintains a neutral stance with the United States",
@@ -923,6 +923,45 @@
       "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
       "source": "The Guardian",
       "published_date": "2026-12-24T14:06:53+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+      "title": "Ukraine war briefing: Zelenskyy warns Russia planning \u2018massive\u2019 attacks before next ceasefire",
+      "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+      "source": "The Guardian",
+      "published_date": "2026-12-27T02:51:11+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "source": "The Guardian",
+      "published_date": "2026-12-27T07:00:46+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T13:06:30+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

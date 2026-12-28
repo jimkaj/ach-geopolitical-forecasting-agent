@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261224_200457",
-  "last_update": "2026-12-24T20:07:01.572681",
+  "matrix_version": "20261228_173054",
+  "last_update": "2026-12-28T17:32:20.127269",
   "hypothesis_names": {
     "h1": "Israel supports the United States",
     "h2": "Israel maintains a neutral stance with the United States",
@@ -2158,6 +2158,32 @@
       "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
       "source": "The Guardian",
       "published_date": "2026-12-23T16:23:09+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "title": "Eisenkot promises \u2018firm action\u2019 after more violent protests by Netanyahu supporters",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "source": "The Guardian",
+      "published_date": "2026-12-27T17:13:32+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "title": "Monday briefing: \u2018It doesn\u2019t feel like a ceasefire\u2019 \u2013 the reality of daily life in Gaza",
+      "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T06:40:12+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

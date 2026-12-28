@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261224_200413",
-  "last_update": "2026-12-24T20:04:57.348444",
+  "matrix_version": "20261228_172855",
+  "last_update": "2026-12-28T17:30:54.029302",
   "hypothesis_names": {
     "h1": "Iran supports the United States",
     "h2": "Iran maintains a neutral stance with the United States",
@@ -2825,6 +2825,45 @@
         "h1": "N/A",
         "h2": "N/A",
         "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "source": "The Guardian",
+      "published_date": "2026-12-26T16:23:08+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "source": "The Guardian",
+      "published_date": "2026-12-27T05:40:00+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 0.9
+    },
+    {
+      "article_id": "world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "source": "The Guardian",
+      "published_date": "2026-12-27T18:18:58+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
       },
       "confidence": 1.0
     }

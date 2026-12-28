@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261224_195857",
-  "last_update": "2026-12-24T20:04:13.789338",
+  "matrix_version": "20261228_171715",
+  "last_update": "2026-12-28T17:28:55.541361",
   "hypothesis_names": {
     "h1": "China supports the United States",
     "h2": "China maintains a neutral stance with the United States",
@@ -6883,6 +6883,188 @@
         "h3": "N/A"
       },
       "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "source": "The Guardian",
+      "published_date": "2026-12-26T10:00:18+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "title": "Rare all-white panda in China makes \u2018amazing\u2019 survival into adulthood",
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "source": "The Guardian",
+      "published_date": "2026-12-25T05:00:46+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/cuba-attack-trump-administration",
+      "title": "US launches \u2018precision strike\u2019 against Cuba, Trump says",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T10:49:45+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "title": "Democratic \u2018gang of eight\u2019 members say they weren\u2019t briefed before Cuba strikes",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T15:54:02+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T11:09:04+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "title": "Iran dismisses US proposal of direct talks as propaganda to \u2018prepare ground for another attack\u2019",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T17:16:46+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T15:06:29+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "title": "Why has the US attacked Cuba, and what might happen next?",
+      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T16:58:45+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "title": "Cuba\u2019s president accuses US of \u2018unjustified\u2019 attack as world leaders condemn strike",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T13:51:09+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "title": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message",
+      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "source": "The Guardian",
+      "published_date": "2026-12-25T14:57:53+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/27/hot-springs-hot-tubs-hygiene-rules-iceland-bathing-culture",
+      "title": "Hot springs, hot tubs and hygiene rules: Iceland\u2019s bathing culture",
+      "url": "https://www.theguardian.com/world/2026/dec/27/hot-springs-hot-tubs-hygiene-rules-iceland-bathing-culture",
+      "source": "The Guardian",
+      "published_date": "2026-12-27T08:00:46+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+      "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T13:02:52+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "source": "The Guardian",
+      "published_date": "2026-12-25T22:54:57+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "source": "The Guardian",
+      "published_date": "2026-12-23T10:30:22+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 0.9
     }
   ]
 }
