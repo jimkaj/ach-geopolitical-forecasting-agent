@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261228_172855",
-  "last_update": "2026-12-28T17:30:54.029302",
+  "matrix_version": "20261229_203847",
+  "last_update": "2026-12-29T20:39:30.887661",
   "hypothesis_names": {
     "h1": "Iran supports the United States",
     "h2": "Iran maintains a neutral stance with the United States",
@@ -2864,6 +2864,19 @@
         "h1": "--",
         "h2": "-",
         "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "source": "The Guardian",
+      "published_date": "2026-12-29T13:00:54+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
       },
       "confidence": 1.0
     }

@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261228_171715",
-  "last_update": "2026-12-28T17:28:55.541361",
+  "matrix_version": "20261229_203210",
+  "last_update": "2026-12-29T20:38:47.576220",
   "hypothesis_names": {
     "h1": "China supports the United States",
     "h2": "China maintains a neutral stance with the United States",
@@ -7065,6 +7065,123 @@
         "h3": "+"
       },
       "confidence": 0.9
+    },
+    {
+      "article_id": "world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana \u2013 live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "source": "The Guardian",
+      "published_date": "2026-12-29T20:20:29+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "source": "The Guardian",
+      "published_date": "2026-12-29T19:06:27+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+      "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility test again",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+      "source": "The Guardian",
+      "published_date": "2026-12-29T13:28:39+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after US strike",
+      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "source": "The Guardian",
+      "published_date": "2026-12-29T05:34:15+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "source": "The Guardian",
+      "published_date": "2026-12-29T06:40:41+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 0.9666666666666667
+    },
+    {
+      "article_id": "world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+      "title": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T20:03:34+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 0.8333333333333334
+    },
+    {
+      "article_id": "world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+      "title": "Brazil leads leftwing Latin America in denouncing Trump\u2019s Cuba attack",
+      "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+      "source": "The Guardian",
+      "published_date": "2026-12-28T18:00:26+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+      "title": "\u2018Very basic and pretty old\u2019: images of alleged Cuban drones leave experts sceptical over threat to US",
+      "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+      "source": "The Guardian",
+      "published_date": "2026-12-29T19:20:34+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/29/what-next-cuba-government-usa-trump-miguel-diaz-canel",
+      "title": "What next for Cuba\u2019s government and could Trump\u2019s attack backfire? What you need to know",
+      "url": "https://www.theguardian.com/world/2026/dec/29/what-next-cuba-government-usa-trump-miguel-diaz-canel",
+      "source": "The Guardian",
+      "published_date": "2026-12-29T05:00:41+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
     }
   ]
 }
