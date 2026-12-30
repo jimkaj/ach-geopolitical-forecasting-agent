@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261229_203930",
-  "last_update": "2026-12-29T20:40:11.707318",
+  "matrix_version": "20261230_175335",
+  "last_update": "2026-12-30T17:55:00.701026",
   "hypothesis_names": {
     "h1": "Israel supports the United States",
     "h2": "Israel maintains a neutral stance with the United States",
@@ -2201,6 +2201,32 @@
         "h1": "+",
         "h2": "N/A",
         "h3": "-"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "source": "The Guardian",
+      "published_date": "2026-12-30T14:36:14+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
+      "title": "\u2018If they proscribe us, we get a different vehicle\u2019: Palestine Action ban spawns new protest groups",
+      "url": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
+      "source": "The Guardian",
+      "published_date": "2026-12-30T15:00:23+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
       },
       "confidence": 1.0
     }

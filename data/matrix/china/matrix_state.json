@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261229_203210",
-  "last_update": "2026-12-29T20:38:47.576220",
+  "matrix_version": "20261230_174935",
+  "last_update": "2026-12-30T17:53:34.263247",
   "hypothesis_names": {
     "h1": "China supports the United States",
     "h2": "China maintains a neutral stance with the United States",
@@ -7176,6 +7176,71 @@
       "url": "https://www.theguardian.com/world/2026/dec/29/what-next-cuba-government-usa-trump-miguel-diaz-canel",
       "source": "The Guardian",
       "published_date": "2026-12-29T05:00:41+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "title": "China nearing completion of new military runway in disputed South China Sea",
+      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "source": "The Guardian",
+      "published_date": "2026-12-30T04:00:10+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "title": "Cuba\u2019s president vows defiance against Trump administration pressure and casts doubt on US reason for attack \u2013 live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian",
+      "published_date": "2026-12-30T17:17:26+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/30/ordinary-cubans-are-caught-in-the-ideological-crossfire",
+      "title": "Ordinary Cubans are caught in the ideological crossfire",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ordinary-cubans-are-caught-in-the-ideological-crossfire",
+      "source": "The Guardian",
+      "published_date": "2026-12-30T16:54:03+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+      "title": "Pope Leo urges US and Cuba to open \u2018sincere dialogue\u2019 after Havana strike",
+      "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+      "source": "The Guardian",
+      "published_date": "2026-12-30T13:02:45+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+      "title": "Trump\u2019s \u2018fever dream\u2019 of making Cuba a second Venezuela will fail, experts say",
+      "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+      "source": "The Guardian",
+      "published_date": "2026-12-30T08:00:13+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",
