@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261230_174935",
-  "last_update": "2026-12-30T17:53:34.263247",
+  "matrix_version": "20261231_203104",
+  "last_update": "2026-12-31T20:34:16.537935",
   "hypothesis_names": {
     "h1": "China supports the United States",
     "h2": "China maintains a neutral stance with the United States",
@@ -7241,6 +7241,58 @@
       "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
       "source": "The Guardian",
       "published_date": "2026-12-30T08:00:13+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+      "title": "China accused of crackdown on unofficial Christian groups in 2026",
+      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+      "source": "The Guardian",
+      "published_date": "2026-12-31T14:18:30+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "source": "The Guardian",
+      "published_date": "2026-12-31T04:49:39+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "title": "Chinese engines are powering new wave of Russian drones, experts say",
+      "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "source": "The Guardian",
+      "published_date": "2026-12-31T05:00:43+00:00",
+      "marks": {
+        "h1": "--",
+        "h2": "-",
+        "h3": "++"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/31/trump-iran-us-president-timeline",
+      "title": "\u201851 years\u2019 of US-Iran tension: why Trump\u2019s timeline has shifted",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "source": "The Guardian",
+      "published_date": "2026-12-31T05:00:40+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

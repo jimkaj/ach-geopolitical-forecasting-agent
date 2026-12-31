@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261230_175504",
-  "last_update": "2026-12-30T17:55:04.343585",
+  "matrix_version": "20261231_203707",
+  "last_update": "2026-12-31T20:37:50.371475",
   "hypothesis_names": {
     "h1": "United Arab Emirates supports the United States",
     "h2": "United Arab Emirates maintains a neutral stance with the United States",
@@ -650,6 +650,19 @@
       "url": "https://www.theguardian.com/world/2026/dec/29/violence-against-women-south-africa-johannesburg",
       "source": "The Guardian",
       "published_date": "2026-12-29T06:00:41+00:00",
+      "marks": {
+        "h1": "N/A",
+        "h2": "N/A",
+        "h3": "N/A"
+      },
+      "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "source": "The Guardian",
+      "published_date": "2026-12-31T05:00:42+00:00",
       "marks": {
         "h1": "N/A",
         "h2": "N/A",

@@ -1,6 +1,6 @@
 {
-  "matrix_version": "20261230_175335",
-  "last_update": "2026-12-30T17:55:00.701026",
+  "matrix_version": "20261231_203621",
+  "last_update": "2026-12-31T20:37:03.433132",
   "hypothesis_names": {
     "h1": "Israel supports the United States",
     "h2": "Israel maintains a neutral stance with the United States",
@@ -2229,6 +2229,19 @@
         "h3": "N/A"
       },
       "confidence": 1.0
+    },
+    {
+      "article_id": "world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+      "title": "Palestinian-American goes on hunger strike in Israeli detention",
+      "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+      "source": "The Guardian",
+      "published_date": "2026-12-31T13:24:24+00:00",
+      "marks": {
+        "h1": "-",
+        "h2": "N/A",
+        "h3": "+"
+      },
+      "confidence": 0.7000000000000001
     }
   ]
 }
